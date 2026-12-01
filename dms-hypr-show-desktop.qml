@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -54,7 +55,7 @@ PluginComponent {
             implicitWidth: root.widgetThickness
             implicitHeight: root.widgetThickness
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: root.iconName
                 size: Math.max(16, root.widgetThickness - 8)
@@ -80,7 +81,7 @@ PluginComponent {
             implicitWidth: root.widgetThickness
             implicitHeight: root.widgetThickness
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: root.iconName
                 size: Math.max(16, root.widgetThickness - 8)
